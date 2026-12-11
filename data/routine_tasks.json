@@ -1,0 +1,42 @@
+{
+  "updated_at": "2026-12-11T16:00:00+08:00",
+  "tasks": [
+    {
+      "id": "commute",
+      "title": "精聽 YouTube 精選影片",
+      "subtitle": "平日約 08:00 / 週末約 11:00 · 優先 BBC News Podcast ＋ Bloomberg",
+      "minutes": 20,
+      "badge": "15–30 分鐘",
+      "icon": "headphones",
+      "accent": "amber"
+    },
+    {
+      "id": "review",
+      "title": "晚間 9:00 溫習與小測驗",
+      "subtitle": "每日約 21:00 · 詞彙回顧 ＋ 測驗 ＋ 句子跟讀",
+      "minutes": 15,
+      "badge": "15 分鐘",
+      "icon": "notebook-pen",
+      "accent": "emerald"
+    },
+    {
+      "id": "bedtime",
+      "title": "睡前輕鬆泛聽 Real Vision",
+      "subtitle": "23:00–00:00 睡前 · 輕鬆聽語調與宏觀觀點",
+      "minutes": 15,
+      "badge": "輕鬆泛聽",
+      "icon": "moon",
+      "accent": "cyan"
+    },
+    {
+      "id": "weekly",
+      "title": "每週總複習（星期日專屬）",
+      "subtitle": "星期日約 17:00 · 串連本週高頻詞彙與總結",
+      "minutes": 15,
+      "badge": "週日 15 分鐘",
+      "icon": "award",
+      "accent": "indigo",
+      "sundayOnly": true
+    }
+  ]
+}

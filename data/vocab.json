@@ -1,0 +1,977 @@
+{
+  "updated_at": "2026-12-11T16:00:00+08:00",
+  "source": "english_learning_tracker.html (Gemini 分享 2026-12-11)",
+  "count": 96,
+  "vocab": [
+    {
+      "word": "inflation",
+      "pos": "n.",
+      "phonetic": "in-FLAY-shun",
+      "zh": "通脹（物價普遍上升）",
+      "channel": "Bloomberg Television",
+      "example": "High inflation makes daily expenses higher.",
+      "sources": [
+        "starter",
+        "log-2026-11-29"
+      ]
+    },
+    {
+      "word": "interest rate",
+      "pos": "n.",
+      "phonetic": "IN-trist rayt",
+      "zh": "利率（借貸或存款利息比率）",
+      "channel": "Bloomberg Television",
+      "example": "A lower interest rate usually supports stock prices.",
+      "sources": [
+        "starter",
+        "log-2026-11-29"
+      ]
+    },
+    {
+      "word": "earnings",
+      "pos": "n.",
+      "phonetic": "ER-ningz",
+      "zh": "企業盈利／業績",
+      "channel": "Bloomberg Television",
+      "example": "Tech companies reported strong earnings this quarter.",
+      "sources": [
+        "starter"
+      ]
+    },
+    {
+      "word": "supply chain",
+      "pos": "n.",
+      "phonetic": "suh-PLY chayn",
+      "zh": "供應鏈（由原料到出貨的整個流程）",
+      "channel": "Bloomberg Tech",
+      "example": "AI chip makers are expanding their supply chain.",
+      "sources": [
+        "starter"
+      ]
+    },
+    {
+      "word": "revenue",
+      "pos": "n.",
+      "phonetic": "REV-uh-nyoo",
+      "zh": "營業額／總收入（未扣成本）",
+      "channel": "Bloomberg Tech",
+      "example": "Cloud services became the biggest source of revenue.",
+      "sources": [
+        "starter"
+      ]
+    },
+    {
+      "word": "rally",
+      "pos": "n./v.",
+      "phonetic": "RAL-ee",
+      "zh": "反彈／急升（股市常見用語）",
+      "channel": "Bloomberg Television",
+      "example": "Tech stocks led a strong market rally on Friday.",
+      "sources": [
+        "starter"
+      ]
+    },
+    {
+      "word": "recession",
+      "pos": "n.",
+      "phonetic": "ri-SESH-un",
+      "zh": "經濟衰退（經濟活動持續放緩）",
+      "channel": "Real Vision",
+      "example": "Analysts are debating whether a recession is coming.",
+      "sources": [
+        "starter"
+      ]
+    },
+    {
+      "word": "liquidity",
+      "pos": "n.",
+      "phonetic": "li-KWID-uh-tee",
+      "zh": "流動性（市場上資金充裕的程度）",
+      "channel": "Real Vision",
+      "example": "Global liquidity often drives risk assets higher.",
+      "sources": [
+        "starter"
+      ]
+    },
+    {
+      "word": "trade surplus",
+      "pos": "n. phrase",
+      "phonetic": "trayd SUR-plus",
+      "zh": "貿易順差（出口金額大於進口金額所多出的盈餘）",
+      "example": "China's trade surplus hit a record high in the first eleven months.",
+      "sources": [
+        "log-2026-12-10"
+      ]
+    },
+    {
+      "word": "surge",
+      "pos": "v. / n.",
+      "phonetic": "surj",
+      "zh": "急升、暴漲（形容出口量、股價或需求突然大幅上升）",
+      "example": "Exports surged even though tariffs were still in place.",
+      "sources": [
+        "log-2026-12-10"
+      ]
+    },
+    {
+      "word": "imbalance",
+      "pos": "n.",
+      "phonetic": "im-BAL-uns",
+      "zh": "失衡、不平衡（im- 不 + balance 平衡，常用於貿易或供求失衡）",
+      "example": "Trading partners are worried about the growing trade imbalance.",
+      "sources": [
+        "log-2026-12-10"
+      ]
+    },
+    {
+      "word": "lose ground",
+      "pos": "v. phrase",
+      "phonetic": "looz grownd",
+      "zh": "失去市場份額、落後於對手（字面指「失守陣地」）",
+      "example": "The activewear brand is losing ground to newer rivals.",
+      "sources": [
+        "log-2026-12-10"
+      ]
+    },
+    {
+      "word": "workforce",
+      "pos": "n.",
+      "phonetic": "WURK-fors",
+      "zh": "全體員工、勞動力（work 工作 + force 力量）",
+      "example": "Spotify announced plans to cut 5% of its workforce.",
+      "sources": [
+        "log-2026-12-10"
+      ]
+    },
+    {
+      "word": "impromptu",
+      "pos": "adj.",
+      "phonetic": "im-PROMP-too",
+      "zh": "臨時的、突如其來的（未經事先長期計劃而即時決定的）",
+      "example": "The government declared an impromptu holiday to save energy.",
+      "sources": [
+        "log-2026-12-10"
+      ]
+    },
+    {
+      "word": "breakthrough",
+      "pos": "n.",
+      "phonetic": "BRAYK-throo",
+      "zh": "重大突破（break 衝破 + through 穿過，科技與政治新聞常客）",
+      "example": "AI breakthroughs are changing how companies handle digital security.",
+      "sources": [
+        "log-2026-12-10"
+      ]
+    },
+    {
+      "word": "infrastructure",
+      "pos": "n.",
+      "phonetic": "IN-fruh-struk-cher",
+      "zh": "基礎設施（支撐系統運作的底層架構，如電網、網絡或金融結算系統）",
+      "example": "Blockchain could become the financial infrastructure for AI agents.",
+      "sources": [
+        "log-2026-12-10"
+      ]
+    },
+    {
+      "word": "turning point",
+      "pos": "n. phrase",
+      "phonetic": "TUR-ning poynt",
+      "zh": "轉捩點（局勢出現重大改變的關鍵時刻）",
+      "example": "The election result was a major turning point for the country.",
+      "sources": [
+        "log-2026-12-09"
+      ]
+    },
+    {
+      "word": "secret ballot",
+      "pos": "n. phrase",
+      "phonetic": "SEE-krit BAL-ut",
+      "zh": "不記名投票、秘密投票（ballot 指選票，投票人身份保密）",
+      "example": "Lawmakers chose the new leader in a secret ballot.",
+      "sources": [
+        "log-2026-12-09"
+      ]
+    },
+    {
+      "word": "shut down",
+      "pos": "v. phrase",
+      "phonetic": "shut down",
+      "zh": "停擺、關閉（指政府部門、工廠或系統停止運作）",
+      "example": "The US government could shut down if lawmakers fail to pass a budget.",
+      "sources": [
+        "log-2026-12-09"
+      ]
+    },
+    {
+      "word": "unconstitutional",
+      "pos": "adj.",
+      "phonetic": "un-kon-sti-TYOO-shun-ul",
+      "zh": "違憲的（un- 不 + constitution 憲法 + -al，違反國家憲法）",
+      "example": "The court ruled that the $2.5bn health deal was unconstitutional.",
+      "sources": [
+        "log-2026-12-09"
+      ]
+    },
+    {
+      "word": "crowdfund",
+      "pos": "v.",
+      "phonetic": "KROWD-fund",
+      "zh": "眾籌（crowd 群眾 + fund 籌集資金，向大眾集資完成項目）",
+      "example": "Young designers often crowdfund their new tech gadgets online.",
+      "sources": [
+        "log-2026-12-09"
+      ]
+    },
+    {
+      "word": "nothing short of",
+      "pos": "idiom",
+      "phonetic": "NUTH-ing short uv",
+      "zh": "簡直是、堪稱（字面「絕不少於」，用來強調程度極高）",
+      "example": "The new telescope images are nothing short of magical.",
+      "sources": [
+        "log-2026-12-09"
+      ]
+    },
+    {
+      "word": "oust",
+      "pos": "v.",
+      "phonetic": "owst",
+      "zh": "趕下台、罷免、驅逐（新聞常見短字，指把領袖或高層拉下台）",
+      "example": "Rival parties formed a coalition to oust the prime minister.",
+      "sources": [
+        "log-2026-12-09"
+      ]
+    },
+    {
+      "word": "bearish",
+      "pos": "adj.",
+      "phonetic": "BAIR-ish",
+      "zh": "看淡的、熊市心態（財經高頻詞，預期價格或股市下跌；相反詞為 bullish）",
+      "example": "Many Wall Street investors have turned bearish on tech stocks.",
+      "sources": [
+        "log-2026-12-09"
+      ]
+    },
+    {
+      "word": "ransomware",
+      "pos": "n.",
+      "phonetic": "RAN-sum-wair",
+      "zh": "勒索軟件（ransom 贖金 + software 軟件，鎖住系統勒索贖金的惡意程式）",
+      "example": "The battery maker suffered a suspected ransomware attack.",
+      "sources": [
+        "log-2026-12-08"
+      ]
+    },
+    {
+      "word": "resume",
+      "pos": "v.",
+      "phonetic": "ri-ZOOM",
+      "zh": "恢復、重新開始（注意重音在後，指停頓後復工或復市）",
+      "example": "Production has resumed at seven of its 15 global factories.",
+      "sources": [
+        "log-2026-12-08"
+      ]
+    },
+    {
+      "word": "usher in",
+      "pos": "v. phrase",
+      "phonetic": "USH-er in",
+      "zh": "開啟、迎來（一個新時代，新聞高頻搭配：usher in a new era）",
+      "example": "23-hour US stock sessions are ushering in a new era of trading.",
+      "sources": [
+        "log-2026-12-08"
+      ]
+    },
+    {
+      "word": "round-the-clock",
+      "pos": "adj.",
+      "phonetic": "rownd-the-klok",
+      "zh": "全天候、24 小時不間斷的（像時鐘轉足一圈不停止）",
+      "example": "Markets are moving toward round-the-clock trading.",
+      "sources": [
+        "log-2026-12-08"
+      ]
+    },
+    {
+      "word": "safeguard",
+      "pos": "v.",
+      "phonetic": "SAYF-gard",
+      "zh": "保護、捍衛（safe 安全 + guard 守衛，比 protect 更正式）",
+      "example": "Officials want to oversee AI firms to safeguard encryption.",
+      "sources": [
+        "log-2026-12-08"
+      ]
+    },
+    {
+      "word": "fall apart",
+      "pos": "v. phrase",
+      "phonetic": "fawl uh-PART",
+      "zh": "破裂、告吹（形容商業合併談判、協議或計劃最終失敗）",
+      "example": "Investors asked why the SpaceX and Tesla merger talks fell apart.",
+      "sources": [
+        "log-2026-12-08"
+      ]
+    },
+    {
+      "word": "a thing of the past",
+      "pos": "idiom",
+      "phonetic": "uh thing uv the past",
+      "zh": "成為過去、已成歷史（形容某種舊習慣或優惠不再存在）",
+      "example": "Analysts say ultra-cheap budget flying could be a thing of the past.",
+      "sources": [
+        "log-2026-12-08"
+      ]
+    },
+    {
+      "word": "conviction",
+      "pos": "n.",
+      "phonetic": "kun-VIK-shun",
+      "zh": "堅定信念／投資確信（留意：在法庭新聞中則解作「定罪」）",
+      "example": "True investment conviction must be earned through research.",
+      "sources": [
+        "log-2026-12-08"
+      ]
+    },
+    {
+      "word": "take on",
+      "pos": "v. phrase",
+      "phonetic": "tayk on",
+      "zh": "挑戰、正面迎戰（亦可解作「承擔新工作或任務」）",
+      "example": "The journalist was brave enough to take on powerful leaders.",
+      "sources": [
+        "log-2026-12-07"
+      ]
+    },
+    {
+      "word": "stand up to",
+      "pos": "v. phrase",
+      "phonetic": "stand up too",
+      "zh": "勇敢對抗、挺身反對（如對抗強權或欺凌）",
+      "example": "Maria Ressa has never been afraid to stand up to power.",
+      "sources": [
+        "log-2026-12-07"
+      ]
+    },
+    {
+      "word": "cyber attack",
+      "pos": "n. phrase",
+      "phonetic": "SY-ber uh-TAK",
+      "zh": "網絡攻擊（黑客入侵系統、勒索或盜取資料）",
+      "example": "What can ordinary people do to stay safe from cyber attacks?",
+      "sources": [
+        "log-2026-12-07"
+      ]
+    },
+    {
+      "word": "turbocharge",
+      "pos": "v.",
+      "phonetic": "TUR-boh-charj",
+      "zh": "大幅加速、令……威力倍增（原指汽車引擎「渦輪增壓」）",
+      "example": "Experts warn that AI could turbocharge cyber attacks.",
+      "sources": [
+        "log-2026-12-07"
+      ]
+    },
+    {
+      "word": "back up",
+      "pos": "v. phrase",
+      "phonetic": "bak up",
+      "zh": "備份資料（亦解作在討論中「支持／佐證某人的說法」）",
+      "example": "Remember to update your phone and back up your data.",
+      "sources": [
+        "log-2026-12-07"
+      ]
+    },
+    {
+      "word": "closure",
+      "pos": "n.",
+      "phonetic": "KLOH-zher",
+      "zh": "了結、心理釋懷（痛苦或漫長的事告一段落，心裡得以放下）",
+      "example": "Survivors described the final outcome as a moment of closure.",
+      "sources": [
+        "log-2026-12-07"
+      ]
+    },
+    {
+      "word": "oversight",
+      "pos": "n.",
+      "phonetic": "OH-ver-syt",
+      "zh": "監管、監督（over 在上 + sight 監看，指國會或機構審查監督）",
+      "example": "Lawmakers are planning tougher oversight of government spending.",
+      "sources": [
+        "log-2026-12-07"
+      ]
+    },
+    {
+      "word": "outrun",
+      "pos": "v.",
+      "phonetic": "owt-RUN",
+      "zh": "跑贏、增長速度超越（out 超越 + run 跑，如樓價升幅跑贏人工）",
+      "example": "In many big cities, home prices often outrun incomes.",
+      "sources": [
+        "log-2026-12-07"
+      ]
+    },
+    {
+      "word": "hand the baton on",
+      "pos": "idiom",
+      "phonetic": "hand the buh-TON on",
+      "zh": "交棒、傳承下去（baton 原指接力棒，指把職責交給下一任）",
+      "example": "After her final lunch this year, she will hand the baton on to a new host.",
+      "sources": [
+        "log-2026-12-06"
+      ]
+    },
+    {
+      "word": "long-awaited",
+      "pos": "adj.",
+      "phonetic": "long-uh-WAY-tid",
+      "zh": "期待已久的、盼望多時的（形容等了很久終於推出的項目）",
+      "example": "California has opened its long-awaited wildlife crossing.",
+      "sources": [
+        "log-2026-12-06"
+      ]
+    },
+    {
+      "word": "habitat",
+      "pos": "n.",
+      "phonetic": "HAB-i-tat",
+      "zh": "棲息地（野生動物自然生活與覓食的環境）",
+      "example": "The bridge helps animals move safely between habitats.",
+      "sources": [
+        "log-2026-12-06"
+      ]
+    },
+    {
+      "word": "deliver a baby",
+      "pos": "v. phrase",
+      "phonetic": "di-LIV-er uh BAY-bee",
+      "zh": "接生嬰兒（留意 deliver 除「送貨／交成績」外的生活用法）",
+      "example": "The police officer unexpectedly helped deliver a baby girl by the road.",
+      "sources": [
+        "log-2026-12-06"
+      ]
+    },
+    {
+      "word": "striking",
+      "pos": "adj.",
+      "phonetic": "STRY-king",
+      "zh": "引人注目的、搶眼的、令人印象深刻的",
+      "example": "Scientists found an Antarctic sea worm with striking blond hair.",
+      "sources": [
+        "log-2026-12-06"
+      ]
+    },
+    {
+      "word": "disinformation",
+      "pos": "n.",
+      "phonetic": "dis-in-fer-MAY-shun",
+      "zh": "虛假資訊、刻意散播的假消息（比 misinformation 更強調蓄意造假）",
+      "example": "Leaders called the fake transcript a crude attempt at disinformation.",
+      "sources": [
+        "log-2026-12-06"
+      ]
+    },
+    {
+      "word": "productivity",
+      "pos": "n.",
+      "phonetic": "pro-duk-TIV-i-tee",
+      "zh": "生產力（同樣時間內能創造的經濟價值，推動長期增長的關鍵）",
+      "example": "Economic growth depends on population, debt, and productivity.",
+      "sources": [
+        "log-2026-12-06"
+      ]
+    },
+    {
+      "word": "refinance",
+      "pos": "v.",
+      "phonetic": "ree-FY-nans",
+      "zh": "再融資／借新還舊（債務到期時重新借款去償還舊債）",
+      "example": "When global debt matures, governments often have to refinance it.",
+      "sources": [
+        "log-2026-12-06"
+      ]
+    },
+    {
+      "word": "encryption",
+      "pos": "n.",
+      "phonetic": "en-KRIP-shun",
+      "zh": "加密技術（保護數碼資料與資產不被破解的「數碼鎖」）",
+      "example": "Organisations were urged to update their encryption systems.",
+      "sources": [
+        "log-2026-12-05"
+      ]
+    },
+    {
+      "word": "go from strength to strength",
+      "pos": "idiom",
+      "phonetic": "go frum strength too strength",
+      "zh": "越做越強、蒸蒸日上（超地道英式英語，形容品牌或事業持續進步）",
+      "example": "The fitness competition goes from strength to strength.",
+      "sources": [
+        "log-2026-12-05"
+      ]
+    },
+    {
+      "word": "bad publicity",
+      "pos": "n. phrase",
+      "phonetic": "bad pub-LIS-i-tee",
+      "zh": "負面宣傳、公關風波（對品牌或人物形象不利的新聞報導）",
+      "example": "The event stayed popular despite some bad publicity.",
+      "sources": [
+        "log-2026-12-05"
+      ]
+    },
+    {
+      "word": "take to the stand",
+      "pos": "v. phrase",
+      "phonetic": "tayk too the stand",
+      "zh": "出庭作證、走上證人席（stand 指法庭上的證人席）",
+      "example": "The vice president took to the stand at her trial.",
+      "sources": [
+        "log-2026-12-05"
+      ]
+    },
+    {
+      "word": "impeachment",
+      "pos": "n.",
+      "phonetic": "im-PEECH-munt",
+      "zh": "彈劾（議會啟動法律程序審理是否罷免高級官員）",
+      "example": "She faces an impeachment trial over corruption allegations.",
+      "sources": [
+        "log-2026-12-05"
+      ]
+    },
+    {
+      "word": "wider implications",
+      "pos": "n. phrase",
+      "phonetic": "WY-der im-pli-KAY-shunz",
+      "zh": "更深遠的影響／連帶後果（新聞分析極高頻搭配）",
+      "example": "Could this court ruling have wider implications for the country?",
+      "sources": [
+        "log-2026-12-05"
+      ]
+    },
+    {
+      "word": "go on display",
+      "pos": "v. phrase",
+      "phonetic": "go on dis-PLAY",
+      "zh": "公開展出（名畫、文物或巨鑽在博物館或拍賣行向公眾展示）",
+      "example": "One of the largest diamonds ever found goes on display in New York.",
+      "sources": [
+        "log-2026-12-05"
+      ]
+    },
+    {
+      "word": "integration",
+      "pos": "n.",
+      "phonetic": "in-tuh-GRAY-shun",
+      "zh": "整合、融合（把新技術無縫接駁到現有系統或金融基建）",
+      "example": "They discussed Samsung Wallet's blockchain integration.",
+      "sources": [
+        "log-2026-12-05"
+      ]
+    },
+    {
+      "word": "be set to proceed",
+      "pos": "v. phrase",
+      "phonetic": "set too pruh-SEED",
+      "zh": "即將如期進行、獲准繼續推進（常見於被叫停後重新獲批）",
+      "example": "The plan is now set to proceed after the court's ruling.",
+      "sources": [
+        "log-2026-12-04"
+      ]
+    },
+    {
+      "word": "grill",
+      "pos": "v.",
+      "phonetic": "gril",
+      "zh": "嚴厲盤問、連番質詢（原指燒烤，新聞指議員「拷問」高層）",
+      "example": "The tech CEO was grilled at the US Senate for two hours.",
+      "sources": [
+        "log-2026-12-04"
+      ]
+    },
+    {
+      "word": "smuggle",
+      "pos": "v.",
+      "phonetic": "SMUG-ul",
+      "zh": "走私、偷運（違反出口管制偷偷運過邊境）",
+      "example": "Lawmakers asked how advanced AI chips were smuggled overseas.",
+      "sources": [
+        "log-2026-12-04"
+      ]
+    },
+    {
+      "word": "compromise",
+      "pos": "v.",
+      "phonetic": "KOM-pruh-myz",
+      "zh": "危及、損害、洩露（常配 national security，有別於「妥協」）",
+      "example": "Officials worried the incident could compromise national security.",
+      "sources": [
+        "log-2026-12-04"
+      ]
+    },
+    {
+      "word": "influx",
+      "pos": "n.",
+      "phonetic": "IN-fluks",
+      "zh": "大量湧入（in- 進入 + flux 流動，指資金或人潮湧入）",
+      "example": "Are non-profits well-positioned to absorb the influx of funds?",
+      "sources": [
+        "log-2026-12-04"
+      ]
+    },
+    {
+      "word": "draft regulations",
+      "pos": "n. phrase",
+      "phonetic": "draft reg-yoo-LAY-shunz",
+      "zh": "法規草案（尚未正式生效、仍在徵求意見的監管規例）",
+      "example": "Authorities presented draft regulations on humanoid robots.",
+      "sources": [
+        "log-2026-12-04"
+      ]
+    },
+    {
+      "word": "fuel shortage",
+      "pos": "n. phrase",
+      "phonetic": "FYOO-ul SHOR-tij",
+      "zh": "燃料／燃油短缺（同理：chip shortage 晶片短缺）",
+      "example": "A severe fuel shortage has lasted nearly three months in Malawi.",
+      "sources": [
+        "log-2026-12-04"
+      ]
+    },
+    {
+      "word": "diverge",
+      "pos": "v.",
+      "phonetic": "dy-VERJ",
+      "zh": "分道揚鑣、背道而馳（例如基本面與股價走勢相反）",
+      "example": "Sometimes fundamentals and asset prices diverge in the short term.",
+      "sources": [
+        "log-2026-12-04"
+      ]
+    },
+    {
+      "word": "ahead of",
+      "pos": "prep. phrase",
+      "phonetic": "uh-HED uv",
+      "zh": "在（會議或事件）前夕／之前（新聞最愛用來代替 before）",
+      "example": "He was speaking ahead of a meeting of foreign ministers in Brussels.",
+      "sources": [
+        "log-2026-12-03"
+      ]
+    },
+    {
+      "word": "territory",
+      "pos": "n.",
+      "phonetic": "TER-i-tor-ee",
+      "zh": "領土、版圖、管轄範圍",
+      "example": "Officials were concerned the conflict could spread into NATO territory.",
+      "sources": [
+        "log-2026-12-03"
+      ]
+    },
+    {
+      "word": "testify",
+      "pos": "v.",
+      "phonetic": "TES-ti-fy",
+      "zh": "作證、出席聽證會回答質詢（常配 before Congress / in court）",
+      "example": "The CEO was in Washington testifying before members of Congress.",
+      "sources": [
+        "log-2026-12-03"
+      ]
+    },
+    {
+      "word": "wilful blindness",
+      "pos": "n. phrase",
+      "phonetic": "WIL-ful BLYND-nis",
+      "zh": "故意視而不見、隻眼開隻眼閉（明知有問題卻裝作不知道）",
+      "example": "The hearing accused him of showing wilful blindness to security risks.",
+      "sources": [
+        "log-2026-12-03"
+      ]
+    },
+    {
+      "word": "stock listing",
+      "pos": "n. phrase",
+      "phonetic": "stok LIS-ting",
+      "zh": "股票掛牌上市（BBC 常用來淺白表達 IPO 上市）",
+      "example": "He launched the continent's biggest stock listing for his refinery.",
+      "sources": [
+        "log-2026-12-03"
+      ]
+    },
+    {
+      "word": "keynote",
+      "pos": "n.",
+      "phonetic": "KEE-noht",
+      "zh": "主題演講、重頭戲演講（科技發佈會最核心的演講）",
+      "example": "Huang usually delivers the keynote at this tech event.",
+      "sources": [
+        "log-2026-12-03"
+      ]
+    },
+    {
+      "word": "fundamentals",
+      "pos": "n.",
+      "phonetic": "fun-duh-MEN-tulz",
+      "zh": "基本面（企業或資產的實際收入、用戶與核心實力）",
+      "example": "Long-term investors focus on strong fundamentals.",
+      "sources": [
+        "log-2026-12-03"
+      ]
+    },
+    {
+      "word": "undervalued",
+      "pos": "adj.",
+      "phonetic": "un-der-VAL-yood",
+      "zh": "被低估的（市場價格低於真實價值；反義詞：overvalued）",
+      "example": "Analysts say the asset could be dramatically undervalued.",
+      "sources": [
+        "log-2026-12-03"
+      ]
+    },
+    {
+      "word": "halt",
+      "pos": "v. / n.",
+      "phonetic": "hawlt",
+      "zh": "叫停、暫停、中止（新聞標題最常用來代替 stop）",
+      "example": "A US judge halted the execution at the last minute.",
+      "sources": [
+        "log-2026-12-02"
+      ]
+    },
+    {
+      "word": "concede defeat",
+      "pos": "v. phrase",
+      "phonetic": "kun-SEED di-FEET",
+      "zh": "承認落敗（選舉或比賽後落敗方公開認輸）",
+      "example": "The Prime Minister conceded defeat after the election results.",
+      "sources": [
+        "log-2026-12-02"
+      ]
+    },
+    {
+      "word": "form a coalition",
+      "pos": "v. phrase",
+      "phonetic": "form uh koh-uh-LISH-un",
+      "zh": "組成聯合政府／聯盟（幾個政黨合作組閣執政）",
+      "example": "The winning party may form a coalition to govern the country.",
+      "sources": [
+        "log-2026-12-02"
+      ]
+    },
+    {
+      "word": "uphold",
+      "pos": "v.",
+      "phonetic": "up-HOHLD",
+      "zh": "維持（原判）、支持（法院決定不推翻原本的裁決）",
+      "example": "The Paris court upheld the former president's conviction.",
+      "sources": [
+        "log-2026-12-02"
+      ]
+    },
+    {
+      "word": "plead not guilty",
+      "pos": "v. phrase",
+      "phonetic": "pleed not GIL-tee",
+      "zh": "答辯不認罪（被告在法庭上正式表示自己無罪）",
+      "example": "He pleaded not guilty to all three charges at his trial.",
+      "sources": [
+        "log-2026-12-02"
+      ]
+    },
+    {
+      "word": "tout",
+      "pos": "v.",
+      "phonetic": "towt",
+      "zh": "大力吹捧、高調宣揚（誇讚自己的亮眼數據或政績）",
+      "example": "The White House touted strong economic growth and record holiday spending.",
+      "sources": [
+        "log-2026-12-02"
+      ]
+    },
+    {
+      "word": "deliver results",
+      "pos": "v. phrase",
+      "phonetic": "di-LIV-er ri-ZULTS",
+      "zh": "交出成績、見成效（職場與財經極實用的萬用片語）",
+      "example": "Officials say their economic agenda is delivering results.",
+      "sources": [
+        "log-2026-12-02"
+      ]
+    },
+    {
+      "word": "compliance",
+      "pos": "n.",
+      "phonetic": "kum-PLY-uns",
+      "zh": "合規、遵守法規（金融與科技企業遵守監管要求的必備詞）",
+      "example": "Financial apps must deal with compliance when working with banks.",
+      "sources": [
+        "log-2026-12-02"
+      ]
+    },
+    {
+      "word": "fizzle out",
+      "pos": "v. phrase",
+      "phonetic": "FIZ-ul owt",
+      "zh": "逐漸消退、後勁不繼（像汽水漏氣一樣慢慢無力）",
+      "example": "The morning stock rally fizzled out by the afternoon.",
+      "sources": [
+        "log-2026-12-01"
+      ]
+    },
+    {
+      "word": "pledge",
+      "pos": "n. / v.",
+      "phonetic": "plej",
+      "zh": "公開承諾、保證（新聞標題極常用，比 promise 更正式）",
+      "example": "Investors waited for details after Beijing's support pledge.",
+      "sources": [
+        "log-2026-12-01"
+      ]
+    },
+    {
+      "word": "outperformer",
+      "pos": "n.",
+      "phonetic": "owt-per-FOR-mer",
+      "zh": "表現跑贏大市的股票或指數（out 超越 + perform 表現）",
+      "example": "The tech index was the biggest outperformer last week.",
+      "sources": [
+        "log-2026-12-01"
+      ]
+    },
+    {
+      "word": "rescue fund",
+      "pos": "n. phrase",
+      "phonetic": "RES-kyoo fund",
+      "zh": "救市基金／平準基金（在股市低迷時進場托市的資金）",
+      "example": "Financial firms agreed to expand a stock rescue fund.",
+      "sources": [
+        "log-2026-12-01"
+      ]
+    },
+    {
+      "word": "benchmark",
+      "pos": "n.",
+      "phonetic": "BENCH-mark",
+      "zh": "基準指數／參考指標（用來量度大市表現的「把尺」）",
+      "example": "This index serves as the main benchmark for tech stocks.",
+      "sources": [
+        "log-2026-12-01"
+      ]
+    },
+    {
+      "word": "optimist vs. pessimist",
+      "pos": "n.",
+      "phonetic": "OP-ti-mist / PES-i-mist",
+      "zh": "樂觀主義者 vs. 悲觀主義者（看好 vs. 看淡前景的人）",
+      "example": "You don't have to be a pure optimist or pessimist about AI.",
+      "sources": [
+        "log-2026-12-01"
+      ]
+    },
+    {
+      "word": "grab attention",
+      "pos": "v. phrase",
+      "phonetic": "grab uh-TEN-shun",
+      "zh": "吸引／搶走注意力（形容科技或短片令人分心）",
+      "example": "Modern apps are extraordinarily good at grabbing our attention.",
+      "sources": [
+        "log-2026-12-01"
+      ]
+    },
+    {
+      "word": "metric",
+      "pos": "n.",
+      "phonetic": "MET-rik",
+      "zh": "衡量指標、評估標準（評估表現的核心數據）",
+      "example": "Transaction volume is the best metric for adoption.",
+      "sources": [
+        "log-2026-12-01"
+      ]
+    },
+    {
+      "word": "consumer confidence",
+      "pos": "n.",
+      "phonetic": "kon-SOO-mer KON-fi-dens",
+      "zh": "消費者信心（市民對經濟與消費的樂觀程度）",
+      "example": "Consumer confidence went up this month.",
+      "sources": [
+        "log-2026-11-30"
+      ]
+    },
+    {
+      "word": "power the economy",
+      "pos": "v. phrase",
+      "phonetic": "POW-er the i-KON-uh-mee",
+      "zh": "推動經濟運作／增長（power 在此作動詞「提供動力」）",
+      "example": "Holiday shoppers are still powering the economy.",
+      "sources": [
+        "log-2026-11-30"
+      ]
+    },
+    {
+      "word": "tumble",
+      "pos": "v.",
+      "phonetic": "TUM-bul",
+      "zh": "急跌、大幅下滑（比 fall 更有「滾落」的畫面感）",
+      "example": "The Nasdaq 100 tumbled in sell-first mode.",
+      "sources": [
+        "log-2026-11-30"
+      ]
+    },
+    {
+      "word": "sell-first mode",
+      "pos": "n. phrase",
+      "phonetic": "sel-furst mohd",
+      "zh": "「先沽為敬」模式（投資者緊張時先賣出再算）",
+      "example": "Traders entered sell-first mode after the news.",
+      "sources": [
+        "log-2026-11-30"
+      ]
+    },
+    {
+      "word": "rotate",
+      "pos": "v.",
+      "phonetic": "ROH-tayt",
+      "zh": "資金輪動（資金由一個板塊轉去另一個板塊）",
+      "example": "Markets started to rotate beyond big tech stocks.",
+      "sources": [
+        "log-2026-11-30"
+      ]
+    },
+    {
+      "word": "raise cash",
+      "pos": "v. phrase",
+      "phonetic": "rayz kash",
+      "zh": "套現、籌集現金（賣出資產換成現金）",
+      "example": "Some investors sold assets to raise cash.",
+      "sources": [
+        "log-2026-11-30"
+      ]
+    },
+    {
+      "word": "sticky",
+      "pos": "adj.",
+      "phonetic": "STIK-ee",
+      "zh": "黏性強、資金穩固不易流失（談通脹則指「頑固難跌」）",
+      "example": "Physical gold ETF holdings are proving quite sticky.",
+      "sources": [
+        "log-2026-11-30"
+      ]
+    },
+    {
+      "word": "zoom out",
+      "pos": "v. phrase",
+      "phonetic": "zoom owt",
+      "zh": "拉遠看大局、放眼長線（像相機鏡頭縮小看全貌）",
+      "example": "Zoom out and focus on your long-term returns.",
+      "sources": [
+        "log-2026-11-30"
+      ]
+    }
+  ]
+}
