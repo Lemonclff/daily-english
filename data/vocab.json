@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-11T16:00:00+08:00",
+  "updated_at": "2026-12-11T21:43:34+08:00",
   "source": "english_learning_tracker.html (Gemini 分享 2026-12-11)",
   "count": 96,
   "vocab": [
@@ -100,8 +100,10 @@
       "zh": "貿易順差（出口金額大於進口金額所多出的盈餘）",
       "example": "China's trade surplus hit a record high in the first eleven months.",
       "sources": [
-        "log-2026-12-10"
-      ]
+        "log-2026-12-10",
+        "log-2026-12-11"
+      ],
+      "channel": "BBC News Podcast"
     },
     {
       "word": "surge",
@@ -110,8 +112,10 @@
       "zh": "急升、暴漲（形容出口量、股價或需求突然大幅上升）",
       "example": "Exports surged even though tariffs were still in place.",
       "sources": [
-        "log-2026-12-10"
-      ]
+        "log-2026-12-10",
+        "log-2026-12-11"
+      ],
+      "channel": "BBC News Podcast"
     },
     {
       "word": "imbalance",
@@ -120,8 +124,10 @@
       "zh": "失衡、不平衡（im- 不 + balance 平衡，常用於貿易或供求失衡）",
       "example": "Trading partners are worried about the growing trade imbalance.",
       "sources": [
-        "log-2026-12-10"
-      ]
+        "log-2026-12-10",
+        "log-2026-12-11"
+      ],
+      "channel": "BBC News Podcast"
     },
     {
       "word": "lose ground",
@@ -130,8 +136,10 @@
       "zh": "失去市場份額、落後於對手（字面指「失守陣地」）",
       "example": "The activewear brand is losing ground to newer rivals.",
       "sources": [
-        "log-2026-12-10"
-      ]
+        "log-2026-12-10",
+        "log-2026-12-11"
+      ],
+      "channel": "BBC News Podcast"
     },
     {
       "word": "workforce",
@@ -140,8 +148,10 @@
       "zh": "全體員工、勞動力（work 工作 + force 力量）",
       "example": "Spotify announced plans to cut 5% of its workforce.",
       "sources": [
-        "log-2026-12-10"
-      ]
+        "log-2026-12-10",
+        "log-2026-12-11"
+      ],
+      "channel": "BBC News Podcast"
     },
     {
       "word": "impromptu",
@@ -150,8 +160,10 @@
       "zh": "臨時的、突如其來的（未經事先長期計劃而即時決定的）",
       "example": "The government declared an impromptu holiday to save energy.",
       "sources": [
-        "log-2026-12-10"
-      ]
+        "log-2026-12-10",
+        "log-2026-12-11"
+      ],
+      "channel": "BBC News Podcast"
     },
     {
       "word": "breakthrough",
@@ -160,8 +172,10 @@
       "zh": "重大突破（break 衝破 + through 穿過，科技與政治新聞常客）",
       "example": "AI breakthroughs are changing how companies handle digital security.",
       "sources": [
-        "log-2026-12-10"
-      ]
+        "log-2026-12-10",
+        "log-2026-12-11"
+      ],
+      "channel": "BBC News Podcast"
     },
     {
       "word": "infrastructure",
@@ -170,8 +184,10 @@
       "zh": "基礎設施（支撐系統運作的底層架構，如電網、網絡或金融結算系統）",
       "example": "Blockchain could become the financial infrastructure for AI agents.",
       "sources": [
-        "log-2026-12-10"
-      ]
+        "log-2026-12-10",
+        "log-2026-12-11"
+      ],
+      "channel": "BBC News Podcast"
     },
     {
       "word": "turning point",

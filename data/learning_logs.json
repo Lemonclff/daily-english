@@ -1,8 +1,79 @@
 {
-  "updated_at": "2026-12-11T16:00:00+08:00",
+  "updated_at": "2026-12-11T21:43:34+08:00",
   "source": "english_learning_tracker.html (Gemini 分享 2026-12-11)",
-  "count": 13,
+  "count": 14,
   "logs": [
+    {
+      "id": "log-2026-12-11",
+      "date": "2026-12-11",
+      "channel": "BBC News Podcast",
+      "isStarter": false,
+      "title": "每日溫習：貿易順差、出口急升與 AI 突破（重溫 12 月 10 日精選）",
+      "summary": "2026-12-11 晚間 15 分鐘溫習：今日未有新的早上精選推送，故重溫最近一次（12 月 10 日）精選。回顧 8 個詞彙 trade surplus、surge、imbalance、lose ground、workforce、impromptu、breakthrough、infrastructure，完成填空、配對及中譯英小測驗，並拆解 has hit a record、as exports surge、despite 等句型跟讀。",
+      "videoUrl": "https://podcasts.apple.com/us/podcast/world-business-report/id292651411",
+      "keySentence": {
+        "en": "China's trade surplus has hit a record 1.16 trillion dollars as exports surge despite years of US tariffs.",
+        "breakdown": "has hit a record...（創下……的歷史新高） + as exports surge（隨著出口急升） + despite years of US tariffs（儘管面對多年的美國關稅）。"
+      },
+      "vocab": [
+        {
+          "word": "trade surplus",
+          "pos": "n. phrase",
+          "phonetic": "trayd SUR-plus",
+          "zh": "貿易順差（出口金額大於進口金額所多出的盈餘）",
+          "example": "China's trade surplus hit a record high in the first eleven months."
+        },
+        {
+          "word": "surge",
+          "pos": "v. / n.",
+          "phonetic": "surj",
+          "zh": "急升、暴漲（形容出口量、股價或需求突然大幅上升）",
+          "example": "Exports surged even though tariffs were still in place."
+        },
+        {
+          "word": "imbalance",
+          "pos": "n.",
+          "phonetic": "im-BAL-uns",
+          "zh": "失衡、不平衡（im- 不 + balance 平衡，常用於貿易或供求失衡）",
+          "example": "Trading partners are worried about the growing trade imbalance."
+        },
+        {
+          "word": "lose ground",
+          "pos": "v. phrase",
+          "phonetic": "looz grownd",
+          "zh": "失去市場份額、落後於對手（字面指「失守陣地」）",
+          "example": "The activewear brand is losing ground to newer rivals."
+        },
+        {
+          "word": "workforce",
+          "pos": "n.",
+          "phonetic": "WURK-fors",
+          "zh": "全體員工、勞動力（work 工作 + force 力量）",
+          "example": "Spotify announced plans to cut 5% of its workforce."
+        },
+        {
+          "word": "impromptu",
+          "pos": "adj.",
+          "phonetic": "im-PROMP-too",
+          "zh": "臨時的、突如其來的（未經事先長期計劃而即時決定的）",
+          "example": "The government declared an impromptu holiday to save energy."
+        },
+        {
+          "word": "breakthrough",
+          "pos": "n.",
+          "phonetic": "BRAYK-throo",
+          "zh": "重大突破（break 衝破 + through 穿過，科技與政治新聞常客）",
+          "example": "AI breakthroughs are changing how companies handle digital security."
+        },
+        {
+          "word": "infrastructure",
+          "pos": "n.",
+          "phonetic": "IN-fruh-struk-cher",
+          "zh": "基礎設施（支撐系統運作的底層架構，如電網、網絡或金融結算系統）",
+          "example": "Blockchain could become the financial infrastructure for AI agents."
+        }
+      ]
+    },
     {
       "id": "log-2026-12-10",
       "date": "2026-12-10",
